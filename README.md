@@ -10,42 +10,42 @@ This project visualizes trends, geographical distribution, and patterns in UFO r
 ### **1. Year-wise UFO Sightings**
 Shows the trend of sightings over the years.
 
-![Year-wise Sightings](images/sightingsperyear.png)
+![Year-wise Sightings](https://github.com/Vaibhav-Pacherwal/UFO-Sightings/blob/master/images/sightingsperyear.png)
 
 ---
 
 ### **2. Country-wise Sightings**
 Top countries reporting UFO sightings.
 
-![Country-wise Sightings](images/sightingCountries.png)
+![Country-wise Sightings](https://github.com/Vaibhav-Pacherwal/UFO-Sightings/blob/master/images/sightingCountries.png)
 
 ---
 
 ### **3. Top States per Country**
 Treemap showing the top 5 states with the most sightings in each country.
 
-![State-wise Treemap](images/frequentSightingCountries.png)
+![State-wise Treemap](https://github.com/Vaibhav-Pacherwal/UFO-Sightings/blob/master/images/frequentSightingCountries.png)
 
 ---
 
 ### **4. UFO Shape Distribution**
 Treemap displaying the frequency of different UFO shapes.
 
-![Shape Treemap](images/CommonShapes.png)
+![Shape Treemap](https://github.com/Vaibhav-Pacherwal/UFO-Sightings/blob/master/images/CommonShapes.png)
 
 ---
 
 ### **5. Global Sightings Map**
 Scatter plot of all sightings worldwide using latitude and longitude.
 
-![Global Scatter Map](images/sightingMap.png)
+![Global Scatter Map](https://github.com/Vaibhav-Pacherwal/UFO-Sightings/blob/master/images/sightingMap.png)
 
 ---
 
 ### **6. Sightings Density Heatmap**
 Hexbin plot showing areas with the highest concentration of sightings.
 
-![Heatmap](images/heatmap.png)
+![Heatmap](https://github.com/Vaibhav-Pacherwal/UFO-Sightings/blob/master/images/heatmap.png)
 
 ---
 
